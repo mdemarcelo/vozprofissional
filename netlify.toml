@@ -12,6 +12,79 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
+# URLs legadas e aliases: consolidar sinais nas páginas canônicas ou no destino ativo.
+[[redirects]]
+  from = "/locucao"
+  to = "/locucao.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/locucao/"
+  to = "/locucao.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/shows-eventos"
+  to = "/eventos.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/shows-eventos/"
+  to = "/eventos.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ebook"
+  to = "https://jocular-panda-d393c4.netlify.app/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ebook/"
+  to = "https://jocular-panda-d393c4.netlify.app/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/loc-caricata"
+  to = "/#caricatas"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/loc-caricata/"
+  to = "/#caricatas"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/treinamento"
+  to = "https://gleeful-sundae-7af4fe.netlify.app/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/treinamento/"
+  to = "https://gleeful-sundae-7af4fe.netlify.app/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/dublagem"
+  to = "/dublagem.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/dublagem/"
+  to = "/dublagem.html"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/media/*"
   [headers.values]
