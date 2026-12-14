@@ -63,13 +63,13 @@
 
 [[redirects]]
   from = "/treinamento"
-  to = "https://gleeful-sundae-7af4fe.netlify.app/"
+  to = "/#treinamento"
   status = 301
   force = true
 
 [[redirects]]
   from = "/treinamento/"
-  to = "https://gleeful-sundae-7af4fe.netlify.app/"
+  to = "/#treinamento"
   status = 301
   force = true
 
