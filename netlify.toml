@@ -85,6 +85,67 @@
   status = 301
   force = true
 
+# URLs legadas do antigo blog: preservar a intenção comercial ou de formação.
+[[redirects]]
+  from = "/blog"
+  to = "/#portfolio"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/"
+  to = "/#portfolio"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/post/encontre-o-locutor-perfeito-para-sua-publicidade-com-locutores-publicitários-profissionais"
+  to = "/locucao.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/post/encontre-o-locutor-perfeito-para-sua-publicidade-com-locutores-publicitários-profissionais/"
+  to = "/locucao.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/post/por-que-as-grandes-marcas-pagam-tão-caro-por-um-timbre"
+  to = "/locucao.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/post/por-que-as-grandes-marcas-pagam-tão-caro-por-um-timbre/"
+  to = "/locucao.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/post/locutor-o-abbey-road-da-locução-brasileira"
+  to = "/locucao.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/post/locutor-o-abbey-road-da-locução-brasileira/"
+  to = "/locucao.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/post/como-se-tornar-um-locutor-de-sucesso"
+  to = "/#treinamento"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/post/como-se-tornar-um-locutor-de-sucesso/"
+  to = "/#treinamento"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/media/*"
   [headers.values]
